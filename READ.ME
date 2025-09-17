@@ -1,0 +1,78 @@
+# Projetos de Bancos de Dados
+
+Este repositório contém scripts SQL desenvolvidos em atividades práticas de banco de dados.  
+Cada arquivo `.sql` representa um projeto com suas tabelas, dados e consultas.
+
+---
+
+## 1. bd-empresa
+
+**Descrição:**  
+Banco de dados para gerenciamento de colaboradores de uma empresa fictícia.  
+O sistema armazena informações sobre funcionários, seus salários, cargos e datas de admissão.
+
+**Tabela Principal:**
+
+- **tb_colaboradores**
+  - `id` (BIGINT) – Identificador único do colaborador  
+  - `nome` (VARCHAR) – Nome completo  
+  - `salario` (DECIMAL) – Salário do colaborador  
+  - `cargo` (VARCHAR) – Cargo ocupado  
+  - `dataAdmissao` (DATE) – Data de admissão  
+
+**Exemplo de uso:**
+```sql
+INSERT INTO tb_colaboradores (nome, salario, cargo, dataAdmissao) 
+VALUES ('Ana Oliveira', 2500.00, 'Analista de Marketing', '2025-02-10');
+
+2. db-ecom
+
+Descrição:
+Banco de dados para um e-commerce fictício.
+O sistema armazena informações sobre os produtos vendidos, incluindo preço, estoque e categoria.
+
+Tabela Principal:
+
+tb_produtos
+
+id (BIGINT) – Identificador único do produto
+
+nome (VARCHAR) – Nome do produto
+
+preco (DECIMAL) – Preço do produto
+
+quantidade (INT) – Quantidade em estoque
+
+categoria (VARCHAR) – Categoria do produto
+
+**Exemplo de uso:**
+INSERT INTO tb_produtos (nome, preco, quantidade, categoria) 
+VALUES ('Headset Gamer', 350.00, 15, 'Periféricos');
+
+
+3. db-escola
+
+Descrição:
+Banco de dados para gerenciamento de estudantes de uma escola fictícia.
+O sistema guarda informações sobre os alunos e suas notas.
+
+Tabela Principal:
+
+tb_estudantes
+
+id (BIGINT) – Identificador único do estudante
+
+nome (VARCHAR) – Nome completo
+
+nota (DECIMAL) – Nota do estudante
+
+email (VARCHAR) – Email de contato
+
+telefone (VARCHAR) – Telefone de contato
+
+**Exemplo de uso:**
+INSERT INTO tb_estudantes (nome, nota, email, telefone) 
+VALUES ('Carlos Mendes', 7.8, 'carlos@email.com', '(11) 98765-4321');
+
+
+
